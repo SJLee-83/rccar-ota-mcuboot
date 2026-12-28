@@ -1,0 +1,16 @@
+# 서명 키 (보안 필수)
+*.pem
+*.key
+
+# 빌드 산출물
+*/Debug/
+*.elf
+*.srec
+*.map
+
+# e2studio 로그
+JLinkLog.log
+
+# 파이썬 캐시 (imgtool 실행 산출물)
+__pycache__/
+*.pyc
